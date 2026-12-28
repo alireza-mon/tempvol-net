@@ -1,0 +1,46 @@
+# Model checkpoints & weights
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Data & cache files
+data/
+*.csv
+*.parquet
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments & packaging
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & experiment trackers
+*.log
+runs/
+wandb/
+mlruns/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
